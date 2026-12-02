@@ -21,6 +21,8 @@ CrossDesk 是一款**跨平台远程桌面**（Windows / macOS / Linux / iOS / A
 - [02-详细使用方式](02-usage.md)
 - [03-通信方式与优化](03-communication.md)
 - [04-其他关注点](04-notes.md)
+- [05-安装到 DSH & 账号同步说明](05-install-and-sync.md)
+- [06-自建服务操作手册](06-self-hosting.md)
 
 ## 仓库与分支约定
 
